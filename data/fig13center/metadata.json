@@ -1,0 +1,12 @@
+{
+  "figure": "13 center",
+  "data_dependencies_sha256": {
+    "fig1c/nqs.csv": "8663193fb02c1b9db132808e90ed87b1cf581be794d58cc732684813926ec43d",
+    "fig1c/tpq.csv": "1a772e5aa6cc8f4fc8475fb07aefdf2b3a15d089f2d0f5a0d25400aef32d495f",
+    "fig13left/tpq_supplement.csv": "177da312d875e36e079f7552aea76d4389cbbc632d55fd3ff6c5e9d9d4f6a5cc"
+  },
+  "site_count": 16,
+  "formula": "(energy_nqs - cubic_interpolated_tpq_energy)/16",
+  "source_plot": "plot_bm_paper2.py:300-352",
+  "note": "Full TPQ interpolation knots come from fig1c and fig13left."
+}

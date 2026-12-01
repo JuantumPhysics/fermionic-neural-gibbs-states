@@ -1,0 +1,20 @@
+{
+  "figure": "14",
+  "source_plot": "plot_bm_paper2.py:510-578",
+  "sources_sha256": {
+    "plot_bm_paper2.py": "dc4cb6a72f5421910b454590d27ba966d5f8d2d8bf12b47241b483ab11411e49",
+    "src/operator/observables.py": "3d5169f7c08979fcbab50b94ea671df889e1ef9a2a1c510ff7af1f8d9d9baba0",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x1.0_s1_g-1757091082/tevo_part2.log": "7803cc98898c7ae727681eebbe481d1a20e412c15ffe3d340a5212122285df8a",
+    "tpq/tpq_hubbard_L4x4_N7x7_U1.0.csv": "270297de8110d1a3ab60ee8f9359c5249bf3df1b769c21c2885654a516cc9bae",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x2.0_s1_g-1757265019/tevo_part2.log": "3e95d333182294096ac5804416a8a4c5b3c3f0b489bd3519df4c34b960296584",
+    "tpq/tpq_hubbard_L4x4_N7x7_U2.0.csv": "8d3faf1162c192d15c0db20e01adc408440f24a9e5c2ec83549e141b405c8b1b",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x4.0_s1_g-1757091072/tevo_part2.log": "cef9ef38b4dc84835a0524dbeb27915891250966092940b980f3162b662c56b5",
+    "tpq/tpq_hubbard_L4x4_N7x7_U4.0.csv": "6aabdc0fd53ed9965526d25596d14b3ed88711cdc415740663f8c54500b7193e"
+  },
+  "data_dependencies_sha256": {
+    "fig1c/nqs.csv": "8663193fb02c1b9db132808e90ed87b1cf581be794d58cc732684813926ec43d",
+    "fig1c/metadata.json": "9fe9372f906e96b2aeea2f94f23fb563ea38ac3b94e5093feb0feff35fa10c51",
+    "fig13left/tpq_supplement.csv": "177da312d875e36e079f7552aea76d4389cbbc632d55fd3ff6c5e9d9d4f6a5cc"
+  },
+  "observables": "NQS uses site 11; TPQ is a spatial average."
+}

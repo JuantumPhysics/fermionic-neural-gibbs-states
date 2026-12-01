@@ -1,0 +1,35 @@
+{
+  "figure": "10",
+  "source_plot": "plot_bm_paper2.py:1037-1043,1141-1242",
+  "sources_sha256": {
+    "plot_bm_paper2.py": "dc4cb6a72f5421910b454590d27ba966d5f8d2d8bf12b47241b483ab11411e49",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3645165/config.yaml": "ffea574416c68bcd7e90d43d2b67ebea3535fcbbc6a6f61c25d9b3cea25cfdb3",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3645165/tevo.log": "874301b359b69e0da0abeb2a60cc4102764f28abc5e40cd93b5093842318e685",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3645165/tevo_part2.log": "970954e4b181e2721b48c323f31ca30fa1d4c776edd55a42ac04a4732b427334",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3719146/config.yaml": "bc2dcabb0df62af2c9e509be0b553330e8b5432f78d0509c2acf3206e00e19cc",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3719146/tevo.log": "0b47da1c6ead1e88f3f0e20c06cf6a35e44407e45d74fa8d73d3028b2b2b7adb",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x6.5_s1_3719146/tevo_part2.log": "e7b136e3ef0707b45e3753664b5caae599323f25b2f277925d119b7ad985179a"
+  },
+  "configs": {
+    "tf_L8x8_N26x26_V0.0x6.5_s1_3645165": {
+      "legend": "BiViT",
+      "use_edge_int": null,
+      "use_edge_int_field_present": false,
+      "thermal_n_iters": 150,
+      "model_chunk_size": 4096,
+      "thermal_blur": null,
+      "thermal_blur_field_present": false
+    },
+    "tf_L8x8_N26x26_V0.0x6.5_s1_3719146": {
+      "legend": "No edge embedding",
+      "use_edge_int": false,
+      "use_edge_int_field_present": true,
+      "thermal_n_iters": 125,
+      "model_chunk_size": 16384,
+      "thermal_blur": null,
+      "thermal_blur_field_present": true
+    }
+  },
+  "historical_calculation": "cumulative sum of inner_loss*dt separately for each operator, work followed by cooling; x=2*t",
+  "coordinate": "The horizontal coordinate is beta=2*t; dt is a step in t."
+}

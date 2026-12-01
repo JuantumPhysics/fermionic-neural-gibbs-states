@@ -1,0 +1,3 @@
+# These are source notebooks, not generated checkpoint files.
+!*.ipynb
+.ipynb_checkpoints/

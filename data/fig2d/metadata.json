@@ -1,0 +1,23 @@
+{
+  "figure": "2D",
+  "run": "tf_L8x8_N26x26_V0.0x4.0_s1_1709788",
+  "L": 8,
+  "n_per_spin": 26,
+  "U": 4.0,
+  "n_samples_by_beta": {
+    "0.5": 32768,
+    "1.0": 32768,
+    "2.0": 32768,
+    "3.0": 32768
+  },
+  "sources_sha256": {
+    "plot_samples.ipynb": "0c94201e1b4ba930e7e2db0582c73e880f97ed41338a2cb86f8c7b972a89d4ea",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x4.0_s1_1709788/config.yaml": "da22d51a9300fe5e92891117694ae70ea14576e3091cbd7a9773010f679a569b",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x4.0_s1_1709788/samples/samples_t0.50000.npz": "16b365e3e2705308675967264ffb01119fa73bf3f934f299645ddaa92402315d",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x4.0_s1_1709788/samples/samples_t1.00000.npz": "987582c15e0a064e40953f93eefe6ac6746a13d38605fe976d57ef68429f6004",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x4.0_s1_1709788/samples/samples_t2.00000.npz": "b818aef8c35e915416f6b9a35e8974d311f53dcc92e36a989c6e495a4f998ce9",
+    "hpc-runs/thermal/tf_L8x8_N26x26_V0.0x4.0_s1_1709788/samples/samples_t3.00000.npz": "a5cdf8bccbb5ec3b5c9a12743c765e1753206165b4598663edfafc0d863c753d"
+  },
+  "source_plot": "plot_samples.ipynb, U=4 figure snapshots and S(q) map block",
+  "normalization": "The structure factor is 4 times the Fourier-transformed connected Sz correlation."
+}

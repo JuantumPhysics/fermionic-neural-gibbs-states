@@ -1,0 +1,10 @@
+{
+  "figure": "14 spatial-average alternative",
+  "sources_sha256": {
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x1.0_s1_g-1757091082/tevo_part2.log": "7803cc98898c7ae727681eebbe481d1a20e412c15ffe3d340a5212122285df8a",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x2.0_s1_g-1757265019/tevo_part2.log": "3e95d333182294096ac5804416a8a4c5b3c3f0b489bd3519df4c34b960296584",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x4.0_s1_g-1757091072/tevo_part2.log": "cef9ef38b4dc84835a0524dbeb27915891250966092940b980f3162b662c56b5"
+  },
+  "method": "unweighted arithmetic mean of the 16 logged site means at aligned times",
+  "uncertainty": "not calculated; site covariances are not available from these means"
+}

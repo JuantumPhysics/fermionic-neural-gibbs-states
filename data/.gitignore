@@ -1,0 +1,5 @@
+# Figure inputs in this folder are intentionally part of the release.
+# The surrounding research repository otherwise ignores these formats.
+!*.csv
+!*.npz
+!*.json

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data in your research, please cite the paper below."
+type: software
+title: "Fermionic neural Gibbs states: code and data"
+license: MIT
+authors:
+  - family-names: Nys
+    given-names: Jannes
+preferred-citation:
+  type: article
+  title: "Fermionic neural Gibbs states"
+  authors:
+    - family-names: Nys
+      given-names: Jannes
+    - family-names: Carrasquilla
+      given-names: Juan
+  year: 2025
+  doi: 10.48550/arXiv.2512.04663
+  url: https://arxiv.org/abs/2512.04663

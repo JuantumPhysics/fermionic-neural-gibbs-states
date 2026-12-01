@@ -1,0 +1,32 @@
+{
+  "figure": "9",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3537811": {
+      "n_per_orb": 8,
+      "solver": "lu"
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "n_per_orb": 24,
+      "solver": null
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520843": {
+      "n_per_orb": 48,
+      "solver": null
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:338-378",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3537811/config.yaml": "7aae9a8358920e681d70c867629fb4393cb0e5056747297798056d413d46ed65",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3537811/gs_doubled.log": "a39d3215af533d69c468bb7cc3cb5f2c46f0f40370706eda307bb0d8678da316",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520843/config.yaml": "e71907eabe96addd046c6677cfcb075c004ee1d88a8901814b40d3fa715d5fd2",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520843/gs_doubled.log": "19f3adbe35c3f6070c9f82824c898d0c388d10b123ebf0fcbf907aae1c04c89b"
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "note": "Orbital width 24 is the shared Fig. 3 mu=0.95 run; width-8 config records solver lu, others null."
+}

@@ -1,0 +1,32 @@
+{
+  "figure": "8 left",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "n_hidden_dim": 24,
+      "n_heads": 6
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520836": {
+      "n_hidden_dim": 48,
+      "n_heads": 6
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520841": {
+      "n_hidden_dim": 64,
+      "n_heads": 8
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:384-429",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520836/config.yaml": "04730b764293f84eaea696539c7fa8da9dab8b56a40d29bc039c66107128adb5",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520836/gs_doubled.log": "13da0e56a572ec31a9f0e031a4b6fff8046f6b6257edf0f4b2bd936f0874f8e9",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520841/config.yaml": "aedaf7e7e6b287945c47339971d0f8830297f7abf6ae03b46a0eceb0e0028007",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520841/gs_doubled.log": "a20ad61ebb60f9058a578fd602f911b49199874bfff0a3f3fa4b3913313d8919"
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "note": "Width 24 is the shared Fig. 3 mu=0.95 run; the width-64 config has 8 heads versus 6 for the other widths."
+}

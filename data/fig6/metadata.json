@@ -1,0 +1,29 @@
+{
+  "figure": "6",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3536409": {
+      "burn_in_B": 1
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "burn_in_B": 4
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3536410": {
+      "burn_in_B": 16
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:775-814",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536409/config.yaml": "dc944c6868a62513629f7035f627a2af92ebc4687a8ee77cc50ea03d0cb55a22",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536409/gs_doubled.log": "220c843dbcbc52b8e35c90859f3b12527a44dda87612a44056b6b4228c231208",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536410/config.yaml": "89711e6d9d7d10f6d2eccead533fb0282b2a5ef713d1496e32c660eecdc07b85",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536410/gs_doubled.log": "2d636c2ef115f9093449766d6fa9795f0490083dc8d0cd23d39185c31fc1087c"
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "note": "Burn-in 4B is the shared Fig. 3 mu=0.95 run."
+}

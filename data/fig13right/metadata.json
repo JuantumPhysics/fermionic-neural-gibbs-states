@@ -1,0 +1,12 @@
+{
+  "figure": "13 right",
+  "data_dependencies_sha256": {
+    "fig1c/nqs.csv": "8663193fb02c1b9db132808e90ed87b1cf581be794d58cc732684813926ec43d",
+    "fig1c/tpq.csv": "1a772e5aa6cc8f4fc8475fb07aefdf2b3a15d089f2d0f5a0d25400aef32d495f",
+    "fig1c/ground_state.csv": "aaebcce26cd341d0ec9fedf0c0282418aea2559e2ed8bb77ada6c7f2d4e20a62",
+    "fig13left/tpq_supplement.csv": "177da312d875e36e079f7552aea76d4389cbbc632d55fd3ff6c5e9d9d4f6a5cc"
+  },
+  "formula": "(energy_nqs - energy_tpq)/(energy_tpq - ground_state_energy)",
+  "source_plot": "plot_bm_paper2.py:360-417",
+  "ground_state_sector": "kx=ky=0; scan_kblocks=0."
+}

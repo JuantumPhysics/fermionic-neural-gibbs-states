@@ -1,0 +1,52 @@
+{
+  "figure": "4",
+  "shared_runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "momentum": 0.95,
+      "n_samples": 1024
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520854": {
+      "momentum": 0.8,
+      "n_samples": 1024
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3536399": {
+      "momentum": 0.6,
+      "n_samples": 1024
+    }
+  },
+  "additional_runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3536641": {
+      "momentum": 0.0,
+      "n_samples": 1024
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3536639": {
+      "momentum": 0.0,
+      "n_samples": 2048
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3536761": {
+      "momentum": 0.0,
+      "n_samples": 4096
+    }
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "source_plot": "plot_bm_paper3.py:717-769",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520854/config.yaml": "2c8adee81f6e02c23b0a0e7f785d22cb9efdbb3b0c4f548f9e15c8f8acfa6b82",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520854/gs_doubled.log": "b012bf3dc5384f3f95275c34f91c5849432510de1a048079e9c20d788579df47",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536399/config.yaml": "a2e7000c050ea26bc55838e037105a6258317acbbb7d87075ad3e5c3040652d5",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536399/gs_doubled.log": "de6ccf2e6aac8786c291145aca4b8432d96341cbc22c2de2f49e0e518a8f83e8",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536641/config.yaml": "c2adab457a81fd74527624d863f0ca7c9eb11b85b150df2f2e1b5779e2120612",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536641/gs_doubled.log": "25ae1741e456351d50113d05b5437095962268014ab9e5898d4fe61ecf6c7e92",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536639/config.yaml": "8ef5719351e068b189e1d28148b063e0b72750992b57168dc100dadf30138b33",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536639/gs_doubled.log": "e45ddb6c6a4002e402bab79aca9ece6f9360b5c208b55d03f946213d1ed7bee8",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536761/config.yaml": "055128010573d58344bc9fde31a45019fa4835d5dc754cec2738eb30af92ee3d",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536761/gs_doubled.log": "eb2c751d6bfb0e0ce8515c2df3bd21faf11ff8b9d5a2c14445581080689a6f8b"
+  },
+  "note": "The mu=0, M=1024 run here is distinct from the mu=0 run selected in Fig. 3."
+}

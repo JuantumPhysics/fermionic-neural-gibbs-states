@@ -1,0 +1,25 @@
+{
+  "figure": "1B",
+  "run": "tf_L4x4_N7_V0.0x6.5_s0_406171",
+  "ground_state_energy": -1.993160210732535,
+  "first_excited_energy_float32": -1.6910667419433594,
+  "historical_e_infinity_line": 36.4,
+  "consistently_shifted_e_infinity": 38.39316021073253,
+  "historical_autoscaled_ylim": [
+    0.04328402278243082,
+    53.17213282220372
+  ],
+  "beta_max": 2.0,
+  "sources_sha256": {
+    "plot_bm_paper1.py": "4c766fa5421786a84dbe029d0b2ed420bbf66dd98ad7d102d195c446b87a5e6d",
+    "src/plotting.py": "78e8b5c68c1119edde3815a444e9902fdea6f3205e076779a7f1ff88665c19e4",
+    "paper_data/benchmark_results_L4_D2_V6.5_nf7_exact.csv": "ac4e30bfca364a5d82d1352d0626a515f546c64e41d4c7cf4433e1f777dd7cf9",
+    "paper_data/benchmark_results_L4_D2_V6.5_nf7_exact_eigvals.csv": "e83ce1147fb5b40667623bc202211acd77201132821087a04fc5abf78879deac",
+    "hpc-runs/thermal/tf_L4x4_N7_V0.0x6.5_s0_406171/config.yaml": "3ac1934189dc8f3fa6f99e0c2355bde79f34118f25682a9f376883275741cbbf",
+    "hpc-runs/thermal/tf_L4x4_N7_V0.0x6.5_s0_406171/tevo.log": "b65299bc9cadb3ee0746ecd958d853f390d03ae182ed05fa60e33f37116c4bdb",
+    "hpc-runs/thermal/tf_L4x4_N7_V0.0x6.5_s0_406171/tevo_part2.log": "a4fe8d2a2edbd4369909e32c59c305af32449d2de60892454f62ba424cff1ddb",
+    "paper_data/benchmark_results_L4_D2_V6.5_nf7_dt0.010.csv": "9420cfd357e468a9a6fe605dd502205176bddac5698eada949f8519cdc23bbbb"
+  },
+  "source_plot": "plot_bm_paper1.py:580-700",
+  "tpq_band": "Weighted sample spread."
+}

@@ -1,0 +1,29 @@
+{
+  "figure": "1C",
+  "beta_max": 4.0,
+  "historical_autoscaled_ylim": [
+    -22.828638037894496,
+    8.7600591569845
+  ],
+  "source_plot": "plot_bm_paper2.py:123-207",
+  "sources_sha256": {
+    "plot_bm_paper2.py": "dc4cb6a72f5421910b454590d27ba966d5f8d2d8bf12b47241b483ab11411e49",
+    "src/plotting.py": "78e8b5c68c1119edde3815a444e9902fdea6f3205e076779a7f1ff88665c19e4",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x1.0_s1_g-1757091082/config.yaml": "01e86804edec57005a06611c80d259f6c444557c0220429dadae5640571a9333",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x1.0_s1_g-1757091082/tevo.log": "b1b709f3c233f7edb1a1b9f04bb13e218de852d789fd058ca37a60807a9e3a90",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x1.0_s1_g-1757091082/tevo_part2.log": "7803cc98898c7ae727681eebbe481d1a20e412c15ffe3d340a5212122285df8a",
+    "tpq/tpq_hubbard_L4x4_N7x7_U1.0.csv": "270297de8110d1a3ab60ee8f9359c5249bf3df1b769c21c2885654a516cc9bae",
+    "tpq/gs_hubbard_square_U1.00_n0.88_Lx4_Ly4_Nup7_Ndn7_GS.csv": "8d59a20731d64d917c161a2a21ee1b3f7aa33241264e5c04b7aab04e1014fc9d",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x2.0_s1_g-1757265019/config.yaml": "005c52740fa12d0d0a4ef9c2a2716c9fb71252a2bd0695798f1bd8943f065aea",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x2.0_s1_g-1757265019/tevo.log": "a258ed331610fbd6d9d45ab531ba778251a4ae21fdbb0474dcea9e1a4fff8f5d",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x2.0_s1_g-1757265019/tevo_part2.log": "3e95d333182294096ac5804416a8a4c5b3c3f0b489bd3519df4c34b960296584",
+    "tpq/tpq_hubbard_L4x4_N7x7_U2.0.csv": "8d3faf1162c192d15c0db20e01adc408440f24a9e5c2ec83549e141b405c8b1b",
+    "tpq/gs_hubbard_square_U2.00_n0.88_Lx4_Ly4_Nup7_Ndn7_GS.csv": "1b25384cbe7149924de00bfd3c46d2a741dd2404f8a374f97d184e153610161e",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x4.0_s1_g-1757091072/config.yaml": "ba4f72e806f73e878c2c907bb466384ffc0b9a7e9b4338383f3a15e37afbe4b0",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x4.0_s1_g-1757091072/tevo.log": "db8f9b2d246e9d8246cef7a88dd4c3735cdb500d87273bbc49769c4aa0649c74",
+    "hpc-runs/thermal/tf_L4x4_N7x7_V0.0x4.0_s1_g-1757091072/tevo_part2.log": "cef9ef38b4dc84835a0524dbeb27915891250966092940b980f3162b662c56b5",
+    "tpq/tpq_hubbard_L4x4_N7x7_U4.0.csv": "6aabdc0fd53ed9965526d25596d14b3ed88711cdc415740663f8c54500b7193e",
+    "tpq/gs_hubbard_square_U4.00_n0.88_Lx4_Ly4_Nup7_Ndn7_GS.csv": "e6b81eb8eed9cfb2205a40577a1767cc77c5d3435cf6657b87d9ad3f75b5b3a2"
+  },
+  "ground_state_sector": "kx=ky=0; scan_kblocks=0."
+}

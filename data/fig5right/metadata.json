@@ -1,0 +1,17 @@
+{
+  "figure": "5 right",
+  "source_plot": "plot_bm_paper3.py:599-652",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3538367/gs_doubled.log": "53f2aa37b2d2a67ff544f3307005db3c1310cd88d6e93f7a397523924eb9e071",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3538366/gs_doubled.log": "1b0d05b6a2e5e006ca2263963ed5f214a77f7a275f1240a78964c5f2f939928b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520824/gs_doubled.log": "0f63a33550522e6390f57f70f7bc9583e450be9ae5b8214e80443a03323994b3",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536397/gs_doubled.log": "695e8e853f89d08667e485ccfe772460c883cd4f427c2f2ee1d4996b35beb1cb",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536396/gs_doubled.log": "2f3c7dac43c0309009e1f329a52d2aa8940682ea25f515a2ca134b650186b644"
+  },
+  "fig5left_dependencies_sha256": {
+    "fig5left/energies.csv": "f672c8a71044daeb704b20f33cdcde14261a6a028fe243a2b5bf68517a5c9944",
+    "fig5left/metadata.json": "91e5bcf6db2395279207be0da00c238d97b8baec4f29fe1a7da94da2258d53ed"
+  },
+  "note": "Elapsed minutes are pandas timestamp differences relative to each run's first logged timestamp."
+}

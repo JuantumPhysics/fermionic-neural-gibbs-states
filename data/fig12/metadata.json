@@ -1,0 +1,105 @@
+{
+  "figure": "12",
+  "run_order": [
+    "3550756",
+    "3550735",
+    "3550751",
+    "3550738",
+    "3550747",
+    "3692887",
+    "3550759"
+  ],
+  "runs": {
+    "3550756": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550756",
+      "n_samples": 1024,
+      "n_layers": 2,
+      "n_hidden_dim": 24,
+      "n_heads": 6,
+      "model_name": "lastv2",
+      "chunk_size": 4096,
+      "chunk_size_bwd": 1024
+    },
+    "3550735": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550735",
+      "n_samples": 1024,
+      "n_layers": 2,
+      "n_hidden_dim": 32,
+      "n_heads": 8,
+      "model_name": "lastv2",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 256
+    },
+    "3550751": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550751",
+      "n_samples": 1024,
+      "n_layers": 2,
+      "n_hidden_dim": 40,
+      "n_heads": 8,
+      "model_name": "lastv2",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 256
+    },
+    "3550738": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550738",
+      "n_samples": 1024,
+      "n_layers": 3,
+      "n_hidden_dim": 24,
+      "n_heads": 6,
+      "model_name": "lastv2",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 256
+    },
+    "3550747": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550747",
+      "n_samples": 1024,
+      "n_layers": 2,
+      "n_hidden_dim": 24,
+      "n_heads": 12,
+      "model_name": "lastv2",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 256
+    },
+    "3692887": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3692887",
+      "n_samples": 1024,
+      "n_layers": 2,
+      "n_hidden_dim": 32,
+      "n_heads": 4,
+      "model_name": "lastv3",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 512
+    },
+    "3550759": {
+      "run": "gs_L8x8_N26x26_V6.5_s1_3550759",
+      "n_samples": 2048,
+      "n_layers": 2,
+      "n_hidden_dim": 24,
+      "n_heads": 6,
+      "model_name": "lastv2",
+      "chunk_size": 1024,
+      "chunk_size_bwd": 256
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:1059-1127",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550756/config.yaml": "92572dea876bae4a5c70f3b34d896dbaec38d133786d8ebfb022cc19727f9ae7",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550756/gs_doubled.log": "b65368ba65d8d36333b58c2c08860e0c005427cf12a2a8d0c9ad4dc612e0469b",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550735/config.yaml": "0f200a6a2285862dbed5f9dda120e287e0a720d5542aaf1a9d270024f39ad1b5",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550735/gs_doubled.log": "67a860a98d1be80c60d36c668540801bac9d2b1e37568762c5fba817c243e5d4",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550751/config.yaml": "85d8842b7416faaa79f81943445b9c780383e5b2a9fde8332481e6a40ba9def7",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550751/gs_doubled.log": "21f1e6bfffed7aea56bfe5b789a1625e7eb011b30eb42c967c07e26e1d7cea6a",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550738/config.yaml": "dacb8d4f493ecbc12a38d5b5ebbfa60774cbbc1115fa60f8b1f1d98aabad6081",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550738/gs_doubled.log": "1251a440d4fa558841da200d74a8c0c46394882dbfaa6661ccfbd99b25dea926",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550747/config.yaml": "98ebc499966f73416a816cc6de1fd2dc846c1f7fcc1be50145cb15858af933ce",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550747/gs_doubled.log": "5a086804b39e4d91d7c619cd3a4ebfea6d026534da539dfbcb08f072ff250553",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3692887/config.yaml": "96c9fb05bcaa989193789bef1041a57ddbaec9aaab994946ac52e459327bdbb8",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3692887/gs_doubled.log": "0e309d4783989a41c3d092006f22a0784ed510b6d0320999f2c70852489c21fc",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550759/config.yaml": "3455297d6a8e2521188411e9be3b6e1d448c72c2d2ebabc8aa22e9fdc833e246",
+    "hpc-runs/groundstate/gs_L8x8_N26x26_V6.5_s1_3550759/gs_doubled.log": "d52e2fcd21c373c93411881eeaa946ca0e4518083e255619b6bd07233c4e3211"
+  },
+  "energy_shift": 58.9,
+  "smoothing": "SciPy Savitzky-Golay window 21, degree 3, default mode interp.",
+  "note": "Nonpositive filtered shifted values are not visible on a log axis; source energies remain in this data."
+}

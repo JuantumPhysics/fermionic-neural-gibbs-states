@@ -1,0 +1,34 @@
+{
+  "figure": "11",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "learning_rate": 0.01
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520853": {
+      "learning_rate": 0.02
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520849": {
+      "learning_rate": 0.002
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520852": {
+      "learning_rate": 0.005
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:868-912",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520853/config.yaml": "ff29a39ef5bee784dcdfc2df66d03c246471f804d802f706887837ed3d08f7f7",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520853/gs_doubled.log": "ea72d0878b528e32a44c7eedc00cc364085cda75cb75575cd98786b516de0abf",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520849/config.yaml": "9eeb2f0571e4b0e65f3d968bf07df83516b4d5f30847b3bc7a23ad24b5338daf",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520849/gs_doubled.log": "0b7e9b02c6e2e3e6cae5364dfacc42169087c47ee283d41c9460b6566d78159f",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520852/config.yaml": "214f4d120f3e13fe51ea9b5d54c980e977432eb20c0a398111982f82096398eb",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520852/gs_doubled.log": "f9365a557609bb234174fdb9a93f69a592117d742dee588c91ad052ce9fee2bd"
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "note": "Learning rate 0.01 is the shared Fig. 3 mu=0.95 run."
+}

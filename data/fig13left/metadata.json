@@ -1,0 +1,16 @@
+{
+  "figure": "13 left",
+  "source_plot": "plot_bm_paper2.py:213-296",
+  "source_tpq_sha256": {
+    "tpq/tpq_hubbard_L4x4_N7x7_U1.0.csv": "270297de8110d1a3ab60ee8f9359c5249bf3df1b769c21c2885654a516cc9bae",
+    "tpq/tpq_hubbard_L4x4_N7x7_U2.0.csv": "8d3faf1162c192d15c0db20e01adc408440f24a9e5c2ec83549e141b405c8b1b",
+    "tpq/tpq_hubbard_L4x4_N7x7_U4.0.csv": "6aabdc0fd53ed9965526d25596d14b3ed88711cdc415740663f8c54500b7193e"
+  },
+  "fig1c_dependency_sha256": {
+    "fig1c/nqs.csv": "8663193fb02c1b9db132808e90ed87b1cf581be794d58cc732684813926ec43d",
+    "fig1c/tpq.csv": "1a772e5aa6cc8f4fc8475fb07aefdf2b3a15d089f2d0f5a0d25400aef32d495f",
+    "fig1c/metadata.json": "9fe9372f906e96b2aeea2f94f23fb563ea38ac3b94e5093feb0feff35fa10c51"
+  },
+  "normalization": "z=(E_NQS-E_TPQ)/hypot(sigma_NQS,sigma_TPQ).",
+  "knots": "All original 25 TPQ knots per U are retained to reproduce the original global cubic interpolator."
+}

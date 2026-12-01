@@ -1,0 +1,19 @@
+{
+  "figure": "8 right",
+  "source_plot": "plot_bm_paper3.py:435-484",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520836/gs_doubled.log": "13da0e56a572ec31a9f0e031a4b6fff8046f6b6257edf0f4b2bd936f0874f8e9",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520841/gs_doubled.log": "a20ad61ebb60f9058a578fd602f911b49199874bfff0a3f3fa4b3913313d8919"
+  },
+  "data_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494",
+    "fig8left/additional_energies.csv": "082c2d8e4eb02b2afd78dff3045b6f4e926c60b6cc6711746ca3ac500807ffd6",
+    "fig8left/metadata.json": "6c274877d3cea9cdf39a418748dac242ada3f977ee67deab9d7103ca2a7d8223",
+    "fig7right/elapsed_minutes.csv": "3925e54438534e9995d42b172c9a30aa01e81325538ad50c26d8a24215f3c176",
+    "fig7right/metadata.json": "fd0251da57a511c7ec7e79d20d87edb01246cc5448b44220f92c43fe85668169"
+  },
+  "note": "Width 24 reuses Fig. 7 right depth-2 elapsed times for the identical run."
+}

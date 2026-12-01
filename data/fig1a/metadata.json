@@ -1,0 +1,21 @@
+{
+  "figure": "1A",
+  "ground_state_energy": -7.229497409139551,
+  "beta_max": 2.0,
+  "exact_last_point_beyond_beta_max": 2.0202020202020203,
+  "sources_sha256": {
+    "plot_bm_paper1.py": "4c766fa5421786a84dbe029d0b2ed420bbf66dd98ad7d102d195c446b87a5e6d",
+    "paper_data/benchmark_results_L4_D2_V1.0_nf8_exact.csv": "1f56fbae4c89a152ce5bca48b0dac27c7b1eb0df5bdd47040d81f90ed2726bb2",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758215488/config.yaml": "51aec38e251601147473e0612a3d41033df597890d2e5bbeee0f0f2b6bf34dce",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758215488/tevo.log": "073617840a0e50db04a289f35100465a677d01ab96cfcad7a40cd0f924dbeb77",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758215488/tevo_part2.log": "aa07372566064bc38555dd3693c71ff8cc4cd1dc02db9d6b9412aa7035c69f25",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758277540/config.yaml": "ff815ad3d300d089f0cb7b61417e1f40d3e814ae2f49e81c9e4f08f31f7a5e05",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758277540/tevo.log": "9eee23b33f4af8dd7474ac6abd87aa42ab17affcd2af83d7e3e96c8ebd8c77e1",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_g-1758277540/tevo_part2.log": "66b793063abb13cfbe59e7f567e1dc70124f6828f48f608f21633cd9420cf4b2",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_368029/config.yaml": "7fce73619a06de44a4affec9be03d7370e7c438aaeb1f7a2c6a9b22a8591512c",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_368029/tevo.log": "c45c0c3c7b3c3dcc96f6e4bb290e8bde3332228701f7dc420b26afc0f26febcb",
+    "hpc-runs/thermal/tf_L4x4_N8_V0.0x1.0_s0_368029/tevo_part2.log": "d532b01f9ab3d64598daebf05ae7470a4eb3a4ae1e33f43d0cea1ade337af399"
+  },
+  "source_plot": "plot_bm_paper1.py:127-209",
+  "note": "NQS sigma is Monte Carlo sampling uncertainty."
+}

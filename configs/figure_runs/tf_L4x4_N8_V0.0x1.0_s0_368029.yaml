@@ -1,0 +1,63 @@
+Lx: 4
+Ly: 4
+spinless: true
+beta0: null
+tj: false
+fullsum: false
+long_range: false
+n_per_spin: null
+exp_name: null
+ignore_warnings: false
+force_restart: false
+calc_hoppings: false
+model:
+  n_samples: 4096
+  n_chains: 4096
+  n_discard: 32
+  sweep_fac: 1
+  name: basic
+  n_layers: 2
+  n_hidden_dim: 32
+  n_hidden_fermions: null
+  small_det: false
+  n_per_orb: 1
+  chunk_size: null
+  use_bf: true
+  use_j: true
+vmc:
+  V0: 0.0
+  lr: 0.02
+  n_samples: null
+  diag_shift: 0.001
+  ortho: false
+  n_iters: 1500
+  use_sc: false
+  load_gs: runs/thermal/tf_L4x4_N8_V0.0x6.5_s0_id350202/v0.mpack
+thermal:
+  Vt: 1.0
+  beta: 1.0
+  beta_final: 2.0
+  dt: 0.01
+  dt_Ic: null
+  exact_dynamics: false
+  implicit: true
+  verbose: 2
+  n_iters: 100
+  n_iters_first: 3500
+  diag_prob: 0.2
+  compress: false
+  lr: 0.03
+  n_samples_obs: null
+  n_samples_dump: 0
+  diag_shift: 0.0001
+  block_sr: false
+  prefac_nmf: 0.05
+  load_chpt: null
+  load_chpt2: null
+  load_comp: null
+  n_iters_comp: 2500
+  reestimate_bt: true
+  ncut: null
+  clip: 1.0e-09
+  imp_y_psi: false
+previous_job_id: null

@@ -1,0 +1,17 @@
+# Direct Linux x86-64 NVIDIA dependencies; not a lockfile.
+# For the tested Python 3.11.18 environment, see GPU_INSTALL.md and the frozen snapshot.
+# JAX's cuda12 extra supplies its matching CUDA runtime packages.
+jax[cuda12]==0.10.2
+netket==3.23.0
+flax==0.12.8
+optax==0.2.9
+numpy==2.4.6
+scipy==1.17.1
+jaxopt==0.8.5
+omegaconf==2.4.0
+pandas==3.1.1
+matplotlib==3.11.2
+h5py==3.16.0
+einops==0.8.2
+orjson==3.13.0
+SciencePlots==2.2.2

@@ -1,0 +1,27 @@
+{
+  "figure": "3",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3520846": 0.95,
+    "gs_L4x4_N7x7_V6.5_s1_3536400": 0.9,
+    "gs_L4x4_N7x7_V6.5_s1_3520854": 0.8,
+    "gs_L4x4_N7x7_V6.5_s1_3536399": 0.6,
+    "gs_L4x4_N7x7_V6.5_s1_3520855": 0.0
+  },
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536400/config.yaml": "105d578d4a4ced86c95a9e37cfded67036203e7137e87b0b039b63d9d6c167bf",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536400/gs_doubled.log": "574ecf0ba37ae053bf336f27d87d8c0bf087f6fdc8914b80de95bd2f952c18dd",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520854/config.yaml": "2c8adee81f6e02c23b0a0e7f785d22cb9efdbb3b0c4f548f9e15c8f8acfa6b82",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520854/gs_doubled.log": "b012bf3dc5384f3f95275c34f91c5849432510de1a048079e9c20d788579df47",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536399/config.yaml": "a2e7000c050ea26bc55838e037105a6258317acbbb7d87075ad3e5c3040652d5",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536399/gs_doubled.log": "de6ccf2e6aac8786c291145aca4b8432d96341cbc22c2de2f49e0e518a8f83e8",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520855/config.yaml": "9eacf421f41da41b272464bf129fa2cb7fb668b32290bf66f0e4b852c6bc4303",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520855/gs_doubled.log": "1dd6052efedf59b74a70b21d91e83c8e7d01ca85ff93eb45667331c26c632c60"
+  },
+  "source_plot": "plot_bm_paper3.py:657-711",
+  "energy_shift": 12.87,
+  "smoothing": "Savitzky-Golay window 21, polynomial 3, SciPy default mode interp; applied before plotting on log axis.",
+  "note": "All five actual logs contain exactly iterations 0..2499; no off-axis rows are needed for smoothing."
+}

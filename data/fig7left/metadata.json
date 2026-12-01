@@ -1,0 +1,34 @@
+{
+  "figure": "7 left",
+  "runs": {
+    "gs_L4x4_N7x7_V6.5_s1_3536377": {
+      "n_layers": 4
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520835": {
+      "n_layers": 3
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520846": {
+      "n_layers": 2
+    },
+    "gs_L4x4_N7x7_V6.5_s1_3520833": {
+      "n_layers": 1
+    }
+  },
+  "source_plot": "plot_bm_paper3.py:236-280",
+  "sources_sha256": {
+    "plot_bm_paper3.py": "9fcbee99e2f2aef1162775cbcb34875d694cf1f0b1cfb5bae995c7ea7e9414df",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536377/config.yaml": "cd14ddfe47db69e08fa1e2c695e04fcc0c16d938d75e4d447c864a7656c6bb26",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3536377/gs_doubled.log": "4e9349ceac8858e3058194c0aceb36a6c84b33ed91831966e24083becddb4bbf",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520835/config.yaml": "88fc1b8f16029ba2480bc0d44a314a1c8f8bc8e19f00536e2ccca79bf36c1421",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520835/gs_doubled.log": "d03904f9b57a121876358256f8c6273ae6e873c3072815d6262088c456c8183f",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/config.yaml": "8e6b09f031284e4060f1998044dca03a2ba97b70e31efa64b1984924b0519311",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520846/gs_doubled.log": "1ee39d86abf5472a700b7b87f2330c68029ba60b54d5311d954629260336684b",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520833/config.yaml": "9d6d64039761d7b0a77fce8cbb92d0d769cb54b4aa233ce83732cc80229e5bc0",
+    "hpc-runs/groundstate/gs_L4x4_N7x7_V6.5_s1_3520833/gs_doubled.log": "b41693bcea0ed561336797aea3504fff344b29a947f0a8a16b496b320bb57352"
+  },
+  "fig3_dependencies_sha256": {
+    "fig3/energies.csv": "a9869fc09488c33ec22fd9808758faa75c13d38d853d84a76c76f4a79a77daf8",
+    "fig3/metadata.json": "95ef9bcfe36bafeed08faa4c5a2d34826688959f0e223ce2b8e709b76b150494"
+  },
+  "note": "N_L=2 is the shared Fig. 3 mu=0.95 run."
+}
